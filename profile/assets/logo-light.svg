@@ -6,6 +6,6 @@
   </g>
   <text x="154" y="76" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-1.5">ValMatik</text>
   <rect x="396" y="44" width="76" height="28" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="1.2"/>
-  <text x="434" y="63" text-anchor="middle" fill="#047857" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700">v5.1.0</text>
+  <text x="434" y="63" text-anchor="middle" fill="#047857" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700">v1.0.0</text>
   <text x="156" y="108" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" letter-spacing="2.2">DETERMINISTIC E-INVOICING · RUST &amp; WASM ENGINE</text>
 </svg>
